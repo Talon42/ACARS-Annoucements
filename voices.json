@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "Microsoft Edge via edge-tts; Kokoro via the configured upstream ONNX voice pack",
-  "count": 372,
+  "count": 369,
   "counts_by_engine": {
-    "edge": 318,
+    "edge": 315,
     "kokoro": 54
   },
   "voices": [
@@ -2583,40 +2583,10 @@
     },
     {
       "engine": "edge",
-      "short_name": "fr-FR-DeniseNeural",
-      "gender": "Female",
-      "locale": "fr-FR",
-      "friendly_name": "Microsoft Denise Online (Natural) - French (France)",
-      "content_categories": [
-        "General"
-      ],
-      "voice_personalities": [
-        "Friendly",
-        "Positive"
-      ],
-      "supported": true
-    },
-    {
-      "engine": "edge",
-      "short_name": "fr-FR-EloiseNeural",
-      "gender": "Female",
-      "locale": "fr-FR",
-      "friendly_name": "Microsoft Eloise Online (Natural) - French (France)",
-      "content_categories": [
-        "General"
-      ],
-      "voice_personalities": [
-        "Friendly",
-        "Positive"
-      ],
-      "supported": true
-    },
-    {
-      "engine": "edge",
-      "short_name": "fr-FR-HenriNeural",
+      "short_name": "fr-FR-YvesNeural",
       "gender": "Male",
       "locale": "fr-FR",
-      "friendly_name": "Microsoft Henri Online (Natural) - French (France)",
+      "friendly_name": "Microsoft Yves Online (Natural) - French (France)",
       "content_categories": [
         "General"
       ],
@@ -2628,25 +2598,10 @@
     },
     {
       "engine": "edge",
-      "short_name": "fr-FR-RemyMultilingualNeural",
-      "gender": "Male",
-      "locale": "fr-FR",
-      "friendly_name": "Microsoft RemyMultilingual Online (Natural) - French (France)",
-      "content_categories": [
-        "General"
-      ],
-      "voice_personalities": [
-        "Friendly",
-        "Positive"
-      ],
-      "supported": true
-    },
-    {
-      "engine": "edge",
-      "short_name": "fr-FR-VivienneMultilingualNeural",
+      "short_name": "fr-FR-YvetteNeural",
       "gender": "Female",
       "locale": "fr-FR",
-      "friendly_name": "Microsoft VivienneMultilingual Online (Natural) - French (France)",
+      "friendly_name": "Microsoft Yvette Online (Natural) - French (France)",
       "content_categories": [
         "General"
       ],

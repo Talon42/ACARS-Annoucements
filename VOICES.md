@@ -3,7 +3,7 @@
 Run **Actions > Refresh TTS Voices > Run workflow** to update both engines together.
 The weekly refresh runs on the default branch. Select kokoro for a manual branch refresh; both engines refresh weekly after merge.
 
-**Available voices:** 372 (318 Edge, 54 Kokoro)
+**Available voices:** 369 (315 Edge, 54 Kokoro)
 
 Set tts_engine in config.json to edge or kokoro. Role defaults are in `roles.<role>.voices.<engine>`.
 A templates.json voice override must belong to the selected engine.
@@ -184,11 +184,8 @@ Kokoro model weights: Apache-2.0. See https://huggingface.co/hexgrad/Kokoro-82M.
 | edge | fr-CA-ThierryNeural | Male | fr-CA | Microsoft Thierry Online (Natural) - French (Canada) | Yes |
 | edge | fr-CH-ArianeNeural | Female | fr-CH | Microsoft Ariane Online (Natural) - French (Switzerland) | Yes |
 | edge | fr-CH-FabriceNeural | Male | fr-CH | Microsoft Fabrice Online (Natural) - French (Switzerland) | Yes |
-| edge | fr-FR-DeniseNeural | Female | fr-FR | Microsoft Denise Online (Natural) - French (France) | Yes |
-| edge | fr-FR-EloiseNeural | Female | fr-FR | Microsoft Eloise Online (Natural) - French (France) | Yes |
-| edge | fr-FR-HenriNeural | Male | fr-FR | Microsoft Henri Online (Natural) - French (France) | Yes |
-| edge | fr-FR-RemyMultilingualNeural | Male | fr-FR | Microsoft RemyMultilingual Online (Natural) - French (France) | Yes |
-| edge | fr-FR-VivienneMultilingualNeural | Female | fr-FR | Microsoft VivienneMultilingual Online (Natural) - French (France) | Yes |
+| edge | fr-FR-YvesNeural | Male | fr-FR | Microsoft Yves Online (Natural) - French (France) | Yes |
+| edge | fr-FR-YvetteNeural | Female | fr-FR | Microsoft Yvette Online (Natural) - French (France) | Yes |
 | edge | ga-IE-ColmNeural | Male | ga-IE | Microsoft Colm Online (Natural) - Irish (Ireland) | Yes |
 | edge | ga-IE-OrlaNeural | Female | ga-IE | Microsoft Orla Online (Natural) - Irish (Ireland) | Yes |
 | edge | gl-ES-RoiNeural | Male | gl-ES | Microsoft Roi Online (Natural) - Galician | Yes |
